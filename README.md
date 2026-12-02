@@ -16,7 +16,7 @@ Instalator sam pobiera stąd aktualne pliki i sprawdza ich sumy SHA-256. Orygina
 
 ## Aktualna wersja
 
-- spolszczenie: **2026.12.02**
+- spolszczenie: **0.0.8a**
 - dla wersji gry (Steam build): **27056241**
 
 Folder `files/` jest dla instalatora – nie trzeba z niego nic pobierać ręcznie.
