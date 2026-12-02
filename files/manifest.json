@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "2026.12.02",
+  "game_build": "27056241",
+  "builds": [
+    "27056241"
+  ],
+  "slot": "de-DE",
+  "notes": "",
+  "files": {
+    "Aion2/Content/Paks/L10N/Text/de-DE/pakchunk506000-Windows_0_P.pak": {
+      "source": "de-DE/pakchunk506000-Windows_0_P.pak",
+      "sha256": "e2f65f4ff96e3db03c0d6c388c03c390cc2d39df4f25d23c668950344878ba55",
+      "size": 4869958,
+      "kind": "pak",
+      "originals": [
+        "ee19b8b79073ab02f3e76180c477c5b9116c27685aa5bbc4663830e996d8191a"
+      ]
+    },
+    "Aion2/Config/UserGame.ini": {
+      "source": "config/UserGame.ini",
+      "sha256": "1120c4fc23b511621f18ab33cbac23a3d808393e3eecb55ac2c63a08eed5cc17",
+      "size": 537,
+      "kind": "config"
+    }
+  },
+  "installer_version": "Pierwsze wydanie instlalatora"
+}
