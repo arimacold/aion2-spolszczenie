@@ -6,11 +6,11 @@
     "27137957"
   ],
   "slot": "fr-FR",
-  "notes": "Aktualizacja polskiego PAK (fr-FR)",
+  "notes": "",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "source": "fr-FR/pakchunk507000-Windows_0_P.pak",
-      "sha256": "e867a2ba1b1e9b0fec88ad9b813f00fc93f886b83d52f57ac660a7905a0645e0",
+      "sha256": "dbbb69620cc2cbec9b0923b873fbb54064404c9f0f591747f97c1e9834d75f1c",
       "size": 4872098,
       "kind": "pak",
       "originals": [
