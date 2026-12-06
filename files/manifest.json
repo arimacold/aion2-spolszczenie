@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.0.10a",
+  "version": "0.0.9a",
   "game_build": "27137957",
   "builds": [
     "27137957"
   ],
   "slot": "fr-FR",
-  "notes": "",
+  "notes": "Aktualizacja polskiego PAK (fr-FR)",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "source": "fr-FR/pakchunk507000-Windows_0_P.pak",
@@ -23,6 +23,5 @@
       "size": 541,
       "kind": "config"
     }
-  },
-  "installer_version": "Pierwsze wydanie instlalatora"
+  }
 }
