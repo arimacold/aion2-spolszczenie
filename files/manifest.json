@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.0.9a",
+  "version": "0.0.10a",
   "game_build": "27137957",
   "builds": [
     "27137957"
@@ -23,5 +23,6 @@
       "size": 541,
       "kind": "config"
     }
-  }
+  },
+  "installer_version": "Pierwsze wydanie instlalatora"
 }
