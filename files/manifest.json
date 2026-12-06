@@ -1,28 +1,27 @@
 {
   "schema": 1,
-  "version": "0.0.8a",
-  "game_build": "27056241",
+  "version": "0.0.9a",
+  "game_build": "27137957",
   "builds": [
-    "27056241"
+    "27137957"
   ],
-  "slot": "de-DE",
+  "slot": "fr-FR",
   "notes": "",
   "files": {
-    "Aion2/Content/Paks/L10N/Text/de-DE/pakchunk506000-Windows_0_P.pak": {
-      "source": "de-DE/pakchunk506000-Windows_0_P.pak",
-      "sha256": "e2f65f4ff96e3db03c0d6c388c03c390cc2d39df4f25d23c668950344878ba55",
-      "size": 4869958,
+    "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
+      "source": "fr-FR/pakchunk507000-Windows_0_P.pak",
+      "sha256": "e867a2ba1b1e9b0fec88ad9b813f00fc93f886b83d52f57ac660a7905a0645e0",
+      "size": 4872098,
       "kind": "pak",
       "originals": [
-        "ee19b8b79073ab02f3e76180c477c5b9116c27685aa5bbc4663830e996d8191a"
+        "1667e911ebaf874897df6a9c0852f461f386391ad4c7c9773d64945ec4b94156"
       ]
     },
     "Aion2/Config/UserGame.ini": {
       "source": "config/UserGame.ini",
-      "sha256": "1120c4fc23b511621f18ab33cbac23a3d808393e3eecb55ac2c63a08eed5cc17",
-      "size": 537,
+      "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
+      "size": 541,
       "kind": "config"
     }
-  },
-  "installer_version": "Pierwsze wydanie instlalatora"
+  }
 }
