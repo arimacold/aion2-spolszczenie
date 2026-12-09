@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.0.9a",
+  "version": "0.0.10a",
   "game_build": "27137957",
   "builds": [
     "27137957"
@@ -9,8 +9,8 @@
   "notes": "",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-      "source": "fr-FR/pakchunk507000-Windows_0_P.pak",
-      "sha256": "dbbb69620cc2cbec9b0923b873fbb54064404c9f0f591747f97c1e9834d75f1c",
+      "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
+      "sha256": "e1a83679b4618fbe47da599c4964ab29e8aaed0fed24d7dd05ade2f583a4cab0",
       "size": 4872098,
       "kind": "pak",
       "originals": [
@@ -23,5 +23,51 @@
       "size": 541,
       "kind": "config"
     }
-  }
+  },
+  "variants": [
+    {
+      "id": "full",
+      "label": "Pełna",
+      "description": "Cała gra po polsku; nazwy przedmiotów zostają po angielsku.",
+      "files": {
+        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
+          "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
+          "sha256": "e1a83679b4618fbe47da599c4964ab29e8aaed0fed24d7dd05ade2f583a4cab0",
+          "size": 4872098,
+          "kind": "pak",
+          "originals": [
+            "1667e911ebaf874897df6a9c0852f461f386391ad4c7c9773d64945ec4b94156"
+          ]
+        },
+        "Aion2/Config/UserGame.ini": {
+          "source": "config/UserGame.ini",
+          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
+          "size": 541,
+          "kind": "config"
+        }
+      }
+    },
+    {
+      "id": "eng-menu",
+      "label": "Z angielskim menu",
+      "description": "Jak pełna, ale menu, przyciski i tytuły zadań zostają po angielsku.",
+      "files": {
+        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
+          "source": "eng-menu/fr-FR/pakchunk507000-Windows_0_P.pak",
+          "sha256": "03eb28f581f989c84b142923d461630b1fd6c439f11fe9be96962506a5cff027",
+          "size": 4872098,
+          "kind": "pak",
+          "originals": [
+            "1667e911ebaf874897df6a9c0852f461f386391ad4c7c9773d64945ec4b94156"
+          ]
+        },
+        "Aion2/Config/UserGame.ini": {
+          "source": "config/UserGame.ini",
+          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
+          "size": 541,
+          "kind": "config"
+        }
+      }
+    }
+  ]
 }
