@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "0.0.10b",
-  "game_build": "27227437",
+  "version": "0.0.11a",
+  "game_build": "27280135",
   "builds": [
-    "27227437"
+    "27280135"
   ],
   "slot": "fr-FR",
   "notes": "",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-      "sha256": "60d389974e62e6ac639ea38413cc1f02fd2e16536971489b2f6ee946c7963cb7",
-      "size": 4872326,
+      "sha256": "13fd5594fe87fe5c4f8253281ca15c27e73f74c15ce009b504f0a96cd771f813",
+      "size": 4872338,
       "kind": "pak",
       "originals": [
-        "61d4de34a3767e18bd031219cb2389834fd2ac2fd80e100757c1eb948b8179e9"
+        "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
       ]
     },
     "Aion2/Config/UserGame.ini": {
@@ -32,11 +32,11 @@
       "files": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "60d389974e62e6ac639ea38413cc1f02fd2e16536971489b2f6ee946c7963cb7",
-          "size": 4872326,
+          "sha256": "13fd5594fe87fe5c4f8253281ca15c27e73f74c15ce009b504f0a96cd771f813",
+          "size": 4872338,
           "kind": "pak",
           "originals": [
-            "61d4de34a3767e18bd031219cb2389834fd2ac2fd80e100757c1eb948b8179e9"
+            "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
           ]
         },
         "Aion2/Config/UserGame.ini": {
@@ -54,11 +54,11 @@
       "files": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "source": "eng-menu/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "387e7d41ad705f486131f144fe64130695cb2f04f1051385071f0109707fa415",
-          "size": 4872326,
+          "sha256": "8212b2e95e3b53357f21314007ef47364dfe2b3e3899fed0d4b6c6f9fdbe903f",
+          "size": 4872338,
           "kind": "pak",
           "originals": [
-            "61d4de34a3767e18bd031219cb2389834fd2ac2fd80e100757c1eb948b8179e9"
+            "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
           ]
         },
         "Aion2/Config/UserGame.ini": {
