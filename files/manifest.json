@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "0.0.11a",
-  "game_build": "27280135",
+  "version": "0.0.12a - za jakiś czas będzie wersja 0.0.12b z tłumaczeniem dialogów.",
+  "game_build": "27411248",
   "builds": [
-    "27280135"
+    "27411248"
   ],
   "slot": "fr-FR",
   "notes": "",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-      "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-      "sha256": "13fd5594fe87fe5c4f8253281ca15c27e73f74c15ce009b504f0a96cd771f813",
-      "size": 4872338,
+      "source": "fr-FR/pakchunk507000-Windows_0_P.pak",
+      "sha256": "5d8e572bc48e8410b1024d500f798be6866a7711cfb94e9fe9acbd4cb27b83ba",
+      "size": 5239558,
       "kind": "pak",
       "originals": [
-        "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
+        "b4121f0c2b8e30b1ef7642dd957d0804dd5808cae603a4ff4b9dc5c111420b40"
       ]
     },
     "Aion2/Config/UserGame.ini": {
@@ -23,51 +23,5 @@
       "size": 541,
       "kind": "config"
     }
-  },
-  "variants": [
-    {
-      "id": "full",
-      "label": "Pełna",
-      "description": "Cała gra po polsku; nazwy przedmiotów zostają po angielsku.",
-      "files": {
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-          "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "13fd5594fe87fe5c4f8253281ca15c27e73f74c15ce009b504f0a96cd771f813",
-          "size": 4872338,
-          "kind": "pak",
-          "originals": [
-            "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
-          ]
-        },
-        "Aion2/Config/UserGame.ini": {
-          "source": "config/UserGame.ini",
-          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
-          "size": 541,
-          "kind": "config"
-        }
-      }
-    },
-    {
-      "id": "eng-menu",
-      "label": "Z angielskim menu",
-      "description": "Jak pełna, ale menu, przyciski i tytuły zadań zostają po angielsku.",
-      "files": {
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-          "source": "eng-menu/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "8212b2e95e3b53357f21314007ef47364dfe2b3e3899fed0d4b6c6f9fdbe903f",
-          "size": 4872338,
-          "kind": "pak",
-          "originals": [
-            "19e5786e5ee2e5f9ede00aad99fdfce4f2a84f3b6a7d64c56a39fc06042395c4"
-          ]
-        },
-        "Aion2/Config/UserGame.ini": {
-          "source": "config/UserGame.ini",
-          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
-          "size": 541,
-          "kind": "config"
-        }
-      }
-    }
-  ]
+  }
 }
