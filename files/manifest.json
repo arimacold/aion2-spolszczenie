@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "0.0.12c",
+  "version": "0.0.13a",
   "game_build": "27465954",
   "builds": [
     "27465954"
   ],
   "slot": "fr-FR",
-  "notes": "",
+  "notes": "Poprawione dialogi",
   "files": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-      "sha256": "d7d8a0847a872a9f3578c0d37b3d0678fbabdb4120954f858ea9d1a182ff06a0",
+      "sha256": "50b0ce55940f77f1ac37fed6f753bf28457f748cf812029f48945520c4fbcc5a",
       "size": 5239734,
       "kind": "pak",
       "originals": [
@@ -28,11 +28,11 @@
     {
       "id": "full",
       "label": "Pełna",
-      "description": "Cała gra po polsku; nazwy przedmiotów zostają po angielsku.",
+      "description": "Cała gra po polsku; po angielsku zostają tylko nazwy przedmiotów.",
       "files": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "source": "full/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "d7d8a0847a872a9f3578c0d37b3d0678fbabdb4120954f858ea9d1a182ff06a0",
+          "sha256": "50b0ce55940f77f1ac37fed6f753bf28457f748cf812029f48945520c4fbcc5a",
           "size": 5239734,
           "kind": "pak",
           "originals": [
@@ -49,12 +49,12 @@
     },
     {
       "id": "eng-menu",
-      "label": "Z angielskim menu",
-      "description": "Jak pełna, ale menu, przyciski i tytuły zadań zostają po angielsku.",
+      "label": "Tylko dialogi",
+      "description": "Po polsku dialogi, napisy, przerywniki, zadania i opisy miejsc; menu, przedmioty, umiejętności i nazwy zostają po angielsku.",
       "files": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "source": "eng-menu/fr-FR/pakchunk507000-Windows_0_P.pak",
-          "sha256": "0410139101666d6740b7ae57625833831c779c8ee2f4163e82e2dd0770156d4d",
+          "sha256": "ffd05543909afc5da8a5c025d4deb4d739e87988623cf5f9a42c043be43e6760",
           "size": 5239734,
           "kind": "pak",
           "originals": [
