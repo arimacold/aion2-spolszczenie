@@ -1,3 +1,4 @@
 *.pak binary
+*.dat binary
 *.ini binary
 *.0* binary
