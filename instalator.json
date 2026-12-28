@@ -1,5 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.1.0/AION2-Spolszczenie.zip",
-  "notes": "Przycisk Aktualizuj, wybór wersji z opisem i nowa animowana Daeva."
+  "version": "1.3.0",
+  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.3.0/AION2-Spolszczenie.zip",
+  "notes": "Działa z grą po aktualizacji z 23 grudnia. Ta wersja jest wymagana do nowego spolszczenia.",
+  "min_version": "1.3.0"
 }
