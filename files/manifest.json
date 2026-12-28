@@ -6,10 +6,10 @@
     "27595398"
   ],
   "slot": "fr-FR",
-  "notes": "Działa z grą po aktualizacji z 23 grudnia. Cały polski tekst bez limitu miejsca.",
+  "notes": "",
   "files": {
     "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
-      "source": "full/fr-FR/L10NString.dat",
+      "source": "fr-FR/L10NString.dat",
       "sha256": "f2547643c72df806e7a2361104340206896bcba735fd5737595477acc4df8709",
       "size": 5275236,
       "kind": "loose"
@@ -21,66 +21,6 @@
       "kind": "config"
     }
   },
-  "variants": [
-    {
-      "id": "full",
-      "label": "Pełna",
-      "description": "Cała gra po polsku; po angielsku zostają tylko nazwy przedmiotów.",
-      "files": {
-        "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
-          "source": "full/fr-FR/L10NString.dat",
-          "sha256": "f2547643c72df806e7a2361104340206896bcba735fd5737595477acc4df8709",
-          "size": 5275236,
-          "kind": "loose"
-        },
-        "Aion2/Config/UserGame.ini": {
-          "source": "config/UserGame.ini",
-          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
-          "size": 541,
-          "kind": "config"
-        }
-      },
-      "removes": {
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-          "originals": [
-            "b7aaf69b9956aa73a301204274575132f609d391a21afc2bd75a8de96ce4e830"
-          ]
-        },
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.sig": {},
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.ucas": {},
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.utoc": {}
-      }
-    },
-    {
-      "id": "eng-menu",
-      "label": "Tylko dialogi",
-      "description": "Po polsku dialogi, napisy, przerywniki, zadania i opisy miejsc; menu, przedmioty, umiejętności i nazwy zostają po angielsku.",
-      "files": {
-        "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
-          "source": "eng-menu/fr-FR/L10NString.dat",
-          "sha256": "43cd54364a77d92d9dd703658a2ac55a79c2a3fcff653eb0e65e98022d416abd",
-          "size": 4705780,
-          "kind": "loose"
-        },
-        "Aion2/Config/UserGame.ini": {
-          "source": "config/UserGame.ini",
-          "sha256": "aa35d7616c8cc28be92b123d3bee3a7ff0326cd3f1e5e8051cb180a5e7d99a7e",
-          "size": 541,
-          "kind": "config"
-        }
-      },
-      "removes": {
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
-          "originals": [
-            "b7aaf69b9956aa73a301204274575132f609d391a21afc2bd75a8de96ce4e830"
-          ]
-        },
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.sig": {},
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.ucas": {},
-        "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.utoc": {}
-      }
-    }
-  ],
   "removes": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "originals": [
