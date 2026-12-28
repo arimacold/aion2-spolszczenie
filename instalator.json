@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.3.0/AION2-Spolszczenie.zip",
-  "notes": "Działa z grą po aktualizacji z 23 grudnia. Ta wersja jest wymagana do nowego spolszczenia.",
+  "version": "1.3.1",
+  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.3.1/AION2-Spolszczenie.zip",
+  "notes": "Zapisuje HotfixForNextBoot.ini jak chińska łatka - naprawia koreański zamiast polskiego po patchu z 23.12.",
   "min_version": "1.3.0"
 }
