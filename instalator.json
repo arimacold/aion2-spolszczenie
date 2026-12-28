@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.3.1/AION2-Spolszczenie.zip",
-  "notes": "Zapisuje HotfixForNextBoot.ini jak chińska łatka - naprawia koreański zamiast polskiego po patchu z 23.12.",
+  "version": "1.3.2",
+  "url": "https://github.com/arimacold/aion2-spolszczenie/releases/download/v1.3.2/AION2-Spolszczenie.zip",
+  "notes": "Naprawia koreański/angielski zamiast polskiego po patchu z 23.12 (GamePlatform.ini + hotfix jak chińska łatka). Zamknij grę i kliknij Zainstaluj ponownie.",
   "min_version": "1.3.0"
 }
