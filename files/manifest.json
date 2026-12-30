@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "version": "0.0.14",
-  "game_build": "27595398",
+  "version": "0.0.15a",
+  "game_build": "27758914",
   "builds": [
-    "27595398"
+    "27758914"
   ],
   "slot": "fr-FR",
   "notes": "",
   "files": {
     "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
       "source": "full/fr-FR/L10NString.dat",
-      "sha256": "f2547643c72df806e7a2361104340206896bcba735fd5737595477acc4df8709",
-      "size": 5275236,
+      "sha256": "6055e228802afd488545fc34a2765f66945c31ea0077ce179024b9ae7e0646c8",
+      "size": 5316452,
       "kind": "loose"
     },
     "Aion2/Config/UserGame.ini": {
@@ -29,8 +29,8 @@
       "files": {
         "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
           "source": "full/fr-FR/L10NString.dat",
-          "sha256": "f2547643c72df806e7a2361104340206896bcba735fd5737595477acc4df8709",
-          "size": 5275236,
+          "sha256": "6055e228802afd488545fc34a2765f66945c31ea0077ce179024b9ae7e0646c8",
+          "size": 5316452,
           "kind": "loose"
         },
         "Aion2/Config/UserGame.ini": {
@@ -43,7 +43,7 @@
       "removes": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "originals": [
-            "b7aaf69b9956aa73a301204274575132f609d391a21afc2bd75a8de96ce4e830"
+            "3b0a95335e79e801a14c1b783a6cb4e6388022535918c7b774e88a24b3cd3d0f"
           ]
         },
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.sig": {},
@@ -58,8 +58,8 @@
       "files": {
         "Aion2/Content/L10N/Text/fr-FR/L10NString.dat": {
           "source": "eng-menu/fr-FR/L10NString.dat",
-          "sha256": "43cd54364a77d92d9dd703658a2ac55a79c2a3fcff653eb0e65e98022d416abd",
-          "size": 4705780,
+          "sha256": "c5e1cbe46cdc556fa509d8518eb5cf5e3b03d27f86da5cd6fe881cefe604a389",
+          "size": 4713940,
           "kind": "loose"
         },
         "Aion2/Config/UserGame.ini": {
@@ -72,7 +72,7 @@
       "removes": {
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
           "originals": [
-            "b7aaf69b9956aa73a301204274575132f609d391a21afc2bd75a8de96ce4e830"
+            "3b0a95335e79e801a14c1b783a6cb4e6388022535918c7b774e88a24b3cd3d0f"
           ]
         },
         "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.sig": {},
@@ -84,7 +84,7 @@
   "removes": {
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.pak": {
       "originals": [
-        "b7aaf69b9956aa73a301204274575132f609d391a21afc2bd75a8de96ce4e830"
+        "3b0a95335e79e801a14c1b783a6cb4e6388022535918c7b774e88a24b3cd3d0f"
       ]
     },
     "Aion2/Content/Paks/L10N/Text/fr-FR/pakchunk507000-Windows_0_P.sig": {},
